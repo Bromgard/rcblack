@@ -102,7 +102,7 @@ Notes
 [^36]:[_núna_](https://en.wiktionary.org/wiki/n%C3%BAna)
 [^37]:[_malið_](https://enska.arnastofnun.is/is/ord/27508/tungumal/EN)
 [^38]:[_lófunum_](https://enska.arnastofnun.is/is/ord/27027/tungumal/EN)
-[^39:[_rifbeinin_](https://enska.arnastofnun.is/is/ord/33311/tungumal/EN)
+[^39]:[_rifbeinin_](https://enska.arnastofnun.is/is/ord/33311/tungumal/EN)
 [^40]:[_bakið_](https://enska.arnastofnun.is/is/ord/4635/tungumal/EN)
 [^41]:[_snertir_](https://enska.arnastofnun.is/is/ord/38111/tungumal/EN)
 [^42]:[_bringuna_](https://enska.arnastofnun.is/is/ord/6934/tungumal/EN)
